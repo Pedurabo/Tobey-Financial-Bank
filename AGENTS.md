@@ -41,3 +41,16 @@ Reference: Chip Huyen, *AI Engineering: Building Applications with Foundation Mo
 
 Before planning or implementing changes, read and apply [Evidence-Driven AI Engineering V5](docs/EVIDENCE-DRIVEN-AI-ENGINEERING-V5.md) alongside the existing instructions above. Apply its acceptance checklist to relevant changes, including algorithm selection, data quality, NLP evaluation and human impact where applicable. Record actual evidence and limitations. Preserve stricter project-specific requirements, authorization boundaries and existing accepted checkpoints. Do not introduce AI merely to satisfy the standard.
 <!-- PORTFOLIO-AI-ENGINEERING-V5-END -->
+
+
+<!-- PORTFOLIO-AI-ENGINEERING-V6-BEGIN -->
+## Portfolio engineering standard V6
+
+Read and apply [Evidence-Driven AI Engineering V6](docs/EVIDENCE-DRIVEN-AI-ENGINEERING-V6.md) alongside V5 and existing project governance. Preserve stricter requirements and authorization boundaries. Apply relevant acceptance evidence; do not introduce unnecessary AI.
+<!-- PORTFOLIO-AI-ENGINEERING-V6-END -->
+
+<!-- PORTFOLIO-AI-ENGINEERING-V7-V8-BEGIN -->
+## Portfolio engineering standards V7 and V8
+
+Read and apply [Production ML Engineering V7](docs/PRODUCTION-ML-ENGINEERING-V7.md) and [Probabilistic Intelligence Engineering V8](docs/PROBABILISTIC-INTELLIGENCE-ENGINEERING-V8.md) alongside V5, V6 and stricter project governance. Apply relevant gates only; preserve authorization and accepted architecture. Record actual acceptance evidence and exclusions; documentation adoption is not runtime acceptance. No additional expenditure or unnecessary ML.
+<!-- PORTFOLIO-AI-ENGINEERING-V7-V8-END -->
